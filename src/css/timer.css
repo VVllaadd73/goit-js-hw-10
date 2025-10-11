@@ -1,0 +1,42 @@
+.set-moment {
+	margin: 10px auto;
+}
+
+.timer {
+	display: flex;
+	justify-content: space-between;
+	width: 300px;
+	margin: 10px auto;
+}
+
+.field {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	margin-right: 5px;
+}
+
+.value {
+	font-size: 42px;
+	font-weight: 700;
+	line-height: 1.2;
+	color: #000000;
+}
+
+.label {
+	font-size: 14px;
+	text-transform: uppercase;
+}
+
+#datetime-picker {
+	width: 250px;
+	height: 30px;
+	font-size: 16px;
+}
+
+.set-moment button {
+	width: 50px;
+	height: 35px;
+	font-size: 16px;
+	margin-top: 10px;
+}
