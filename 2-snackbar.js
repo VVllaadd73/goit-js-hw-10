@@ -1,0 +1,2 @@
+import"./assets/modulepreload-polyfill-B5Qt9EMX.js";/* empty css                      */import{i}from"./assets/vendor-BbbuE1sJ.js";const o=document.querySelector(".form");o.addEventListener("submit",s=>{s.preventDefault();const t=Number(o.elements.delay.value),m=o.elements.state.value;new Promise((e,r)=>{setTimeout(()=>{m==="fulfilled"?e(`Fulfilled promise in ${t}ms`):r(`Rejected promise in ${t}ms`)},t)}).then(e=>{i.success({message:e,position:"topRight",timeout:3e3})}).catch(e=>{i.error({message:e,position:"topRight",timeout:3e3})})});
+//# sourceMappingURL=2-snackbar.js.map
