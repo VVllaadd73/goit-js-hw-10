@@ -1,0 +1,32 @@
+form {
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	align-items: center;
+}
+
+.inputL {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin-top: 10px;
+	text-align: left;
+}
+
+.inputD {
+	width: 300px;
+	height: 20px;
+}
+
+.fRadio {
+	width: 280px;
+}
+
+.btn {
+	width: 306px;
+	height: 25px;
+}
+
+.legend {
+	text-align: left;
+}
